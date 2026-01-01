@@ -1,0 +1,51 @@
+{
+    "version": "0.0.113",
+    "plot_id": "a8cbc07a-e0d9-11f0-9440-7c10c944df7f",
+    "output_directory": "refugees_jpg_only_REL2",
+    "layouts": {
+        "umap": {
+            "variants": [
+                {
+                    "n_neighbors": 15,
+                    "min_dist": 0.01,
+                    "layout": "refugees_jpg_only_REL2\\data\\layouts\\umap-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json",
+                    "jittered": "refugees_jpg_only_REL2\\data\\layouts\\umap-jittered-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json"
+                }
+            ]
+        },
+        "alphabetic": {
+            "layout": "refugees_jpg_only_REL2\\data\\layouts\\grid-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json"
+        },
+        "grid": {
+            "layout": "refugees_jpg_only_REL2\\data\\layouts\\rasterfairy-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json"
+        },
+        "categorical": false,
+        "date": false,
+        "geographic": null,
+        "custom": null
+    },
+    "initial_layout": "umap",
+    "point_sizes": {
+        "min": 0,
+        "grid": 0.05263157894736842,
+        "max": 0.0631578947368421,
+        "scatter": 0.010526315789473684,
+        "initial": 0.010526315789473684,
+        "categorical": 0.03157894736842105,
+        "geographic": 0.0013157894736842105
+    },
+    "imagelist": "refugees_jpg_only_REL2\\data\\imagelists\\imagelist-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json",
+    "atlas_dir": "refugees_jpg_only_REL2\\data\\atlases\\a8cbc07a-e0d9-11f0-9440-7c10c944df7f",
+    "metadata": true,
+    "default_hotspots": "refugees_jpg_only_REL2\\data\\hotspots\\hotspot-a8cbc07a-e0d9-11f0-9440-7c10c944df7f.json",
+    "custom_hotspots": "refugees_jpg_only_REL2\\data\\hotspots\\user_hotspots.json",
+    "gzipped": false,
+    "config": {
+        "sizes": {
+            "atlas": 2048,
+            "cell": 32,
+            "lod": 128
+        }
+    },
+    "creation_date": "24-December-2025-17:04:29"
+}
